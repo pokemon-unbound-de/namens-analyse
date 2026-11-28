@@ -14,7 +14,7 @@ per Pfad übergeben.
 | Script | Zweck |
 |---|---|
 | `namens_analyse.py` | Drei Analysen: Namens-Abgleich, englische Reste, Ortsnamen-Einheitlichkeit |
-| `unuebersetzte_texts.py` | Report aller nicht-übersetzten Korpus-Zeilen (EN == DE nach Normalisierung) — „Was fehlt noch?"-Liste für Pre-Stable |
+| `unuebersetzte_texts.py` | Report aller nicht-übersetzten Korpus-Zeilen (EN == DE nach Normalisierung) — „Was fehlt noch?"-Liste (gebaut für die Pre-Stable-Phase, die mit Stable v1.0.0 am 25.11.2026 endete) |
 | `vorlagen_ergaenzen.py` | Vollendet die Vorlagen aus `werkstatt-konsistenz-daten` (6er-Aufgabe 5+6: Item-Kurzformen, Pokédex) |
 | `vorlagen_erstellen.py` | Alternative Vorlagen-Erzeugung komplett aus Kanon + Korpus (ohne Basis-Vorlagen) |
 
